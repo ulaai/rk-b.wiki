@@ -116,7 +116,16 @@ Karakteristik pengguna dari Sistem Reservasi Ruangan dapat dijabarkan dalam tabe
 </li>
 </ul>
 
-<h4>Batasan</h4>
+<h4>2.4 Batasan</h4>
 Pengembangan Sistem Reservasi Ruangan memiliki batasan-batasan sebagai berikut:<br>
+<ol>Sistem Reservasi Ruangan dibuat menggunakan bahasa HTML</ol>
+<ol>Interface nya menggunakan tampilan yang sederhana</ol>
+<ol>Kapasitas memori yang terbatas digunakan untuk menyimpan gambar profil pengguna, data pengguna, status peminjaman ruangan, dan proposal peminjaman</ol>
+<ol>Software pendukung yang digunakan adalah Sublime Text</ol>
+
+<h4>2.5 Lingkungan Operasi</h4>
+Perangkat lunak Sistem Reservasi Ruangan akan berfungsi dengan spesifikasi:
+<ul>Microsoft Windows</ul>
+<ul></ul>
 <ul></ul>
 <ul></ul>
