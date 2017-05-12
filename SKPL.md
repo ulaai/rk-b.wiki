@@ -51,7 +51,7 @@ Dokumen ini secara garis besar terdiri dari tiga bab dengan perincian sebagai be
 <li>Bab 3 Deskripsi Rinci Kebutuhan, mendeskripsikan kebutuhan khusus bagi Sistem Informasi Lapangan, yang meliputi kebutuhan antarmuka eksternal, kebutuhan fungsionalitas, kebutuhan performansi, batasan perancangan, atribut sistem perangkat lunak, dan kebutuhan lain dari Sistem Reservasi Ruangan</li>
 </ul>
 
-<h3>Deskripsi Umum Perangkat Lunak</h3>
+<h3>2. Deskripsi Umum Perangkat Lunak</h3>
 <h4>2.1 Deskripsi Umum Sistem</h4>
 
 <h4>2.2 Fungsi Produk</h4>
@@ -118,14 +118,23 @@ Karakteristik pengguna dari Sistem Reservasi Ruangan dapat dijabarkan dalam tabe
 
 <h4>2.4 Batasan</h4>
 Pengembangan Sistem Reservasi Ruangan memiliki batasan-batasan sebagai berikut:<br>
-<ol>Sistem Reservasi Ruangan dibuat menggunakan bahasa HTML</ol>
-<ol>Interface nya menggunakan tampilan yang sederhana</ol>
-<ol>Kapasitas memori yang terbatas digunakan untuk menyimpan gambar profil pengguna, data pengguna, status peminjaman ruangan, dan proposal peminjaman</ol>
-<ol>Software pendukung yang digunakan adalah Sublime Text</ol>
+<ol>
+<li>Sistem Reservasi Ruangan dibuat menggunakan bahasa HTML</li>
+<li>Interface nya menggunakan tampilan yang sederhana</li>
+<li>Kapasitas memori yang terbatas digunakan untuk menyimpan gambar profil pengguna, data pengguna, status peminjaman ruangan, dan proposal peminjaman</li>
+<li>Software pendukung yang digunakan adalah Sublime Text</li>
+</ol>
 
 <h4>2.5 Lingkungan Operasi</h4>
 Perangkat lunak Sistem Reservasi Ruangan akan berfungsi dengan spesifikasi:
-<ul>Microsoft Windows</ul>
-<ul></ul>
-<ul></ul>
-<ul></ul>
+<ol>
+<li>Platform sistem operasi: Microsoft Windows</li>
+<li>Versi sistem operasi: Windows Server 2003/XP SP2/Vista/7/8/10</li>
+<li>Kerangka kerja: HTML, PHP</li>
+</ol>
+
+<h3>3. Deskripsi Umum Kebutuhan</h3>
+<h4>3.1 Kebutuhan Antarmuka Eksternal</h4>
+<h5></h5>
+<h5></h5>
+<h5></h5>
